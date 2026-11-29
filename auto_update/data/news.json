@@ -1,5 +1,65 @@
 [
   {
+    "title": "สภาพัฒน์ เผย คนไทยยังพึ่งสินเชื่อส่วนบุคคลสู้ค่าครองชีพ เตือนระวังแอปฯ เงินกู้เถื่อน - วารสารการเงินธนาคาร",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JRFY0Ujlfc09jenhPTkxWSkI4SkVMSzljcW43TEU4eDBJZHh5YWE2S1M4am5HVTlMNjVQZ2ViUWxiWmVHbXBta0VDMXNrZnBDQVVVRQ?oc=5",
+    "summary": "สภาพัฒน์ เผย คนไทยยังพึ่งสินเชื่อส่วนบุคคลสู้ค่าครองชีพ เตือนระวังแอปฯ เงินกู้เถื่อน  วารสารการเงินธนาคาร",
+    "source": "GN Cash Loan TH",
+    "published": "2026-11-23",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "NESDB 透露，泰国人仍然依靠个人贷款来支付生活费用。警告：小心应用程序。非法贷款 银行金融杂志",
+    "is_major": true,
+    "fetched_date": "2026-11-29",
+    "title_zh": "【现金贷】 NESDB 透露，泰国人仍然依靠个人贷款来支付生活费用。警告：小心应用程序。非法贷款 - 银行与金融杂志",
+    "source_zh": "GN Cash Loan TH"
+  },
+  {
+    "title": "จ้างงานไทยพุ่ง 5.7% หนี้ครัวเรือนลด สินเชื่อบุคคล-บ้านขยายตัว 4.40% - TNN Thailand",
+    "url": "https://www.tnnthailand.com/wealth/investment/253159/",
+    "summary": "จ้างงานไทยพุ่ง 5.7% หนี้ครัวเรือนลด สินเชื่อบุคคล-บ้านขยายตัว 4.40%  TNN Thailand",
+    "source": "GN Cash Loan TH",
+    "published": "2026-11-23",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "泰国就业激增 5.7%，家庭债务减少 个人和住房贷款增加 4.40%  TNN 泰国",
+    "is_major": true,
+    "fetched_date": "2026-11-29",
+    "title_zh": "【现金贷】 泰国就业激增 5.7%，家庭债务减少 个人和住房贷款增长 4.40% - TNN 泰国",
+    "source_zh": "GN Cash Loan TH"
+  },
+  {
+    "title": "ธปท. ชี้เศรษฐกิจนอกระบบใหญ่ถึง 48% ของ GDP ลุยดึงธุรกิจสุจริต–สกัดเงินเทา - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/news/local/883903",
+    "summary": "ธปท. ชี้เศรษฐกิจนอกระบบใหญ่ถึง 48% ของ GDP ลุยดึงธุรกิจสุจริต–สกัดเงินเทา  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-11-24",
+    "sections": [
+      "digital_lending"
+    ],
+    "summary_zh": "BoT 指出，非正规经济占 GDP 的比重高达 48%。继续吸引诚实的企业——阻止灰色资金。网上商业新闻",
+    "is_major": true,
+    "fetched_date": "2026-11-29",
+    "title_zh": "【现金贷】 BoT 指出，非正规经济占 GDP 的比重高达 48%。继续吸引诚实企业——提取灰色资金——在线商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "Bank Of Thailand Restructures 180,000 Retail Debt Accounts - Retail News Asia",
+    "url": "https://retailnews.asia/bank-of-thailand-restructures-180000-retail-debt-accounts",
+    "summary": "Bank Of Thailand Restructures 180,000 Retail Debt Accounts  Retail News Asia",
+    "source": "Retail News Asia",
+    "published": "2026-11-18",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "泰国银行重组 180,000 个零售债务账户 亚洲零售新闻",
+    "is_major": false,
+    "fetched_date": "2026-11-29",
+    "title_zh": "【金融科技】 泰国银行重组 180,000 个零售债务账户 - 亚洲零售新闻",
+    "source_zh": "Retail News Asia"
+  },
+  {
     "title": "กรุงศรีปล่อยสินเชื่อกรีนโลน 1,200 ล้านบาทให้แก่ BDMS - ประชาชาติธุรกิจ",
     "url": "https://www.prachachat.net/finance/news-2103061",
     "summary": "กรุงศรีปล่อยสินเชื่อกรีนโลน 1,200 ล้านบาทให้แก่ BDMS  ประชาชาติธุรกิจ",
