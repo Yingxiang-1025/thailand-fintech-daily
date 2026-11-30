@@ -1,5 +1,68 @@
 [
   {
+    "title": "ธปท.คุมสินเชื่อ BNPL ม.ค.70 ล็อกอายุ 20 ปี ขยับดอกเบี้ยไม่เกิน 20% - Thansettakij",
+    "url": "https://www.thansettakij.com/economy/674896",
+    "summary": "ธปท.คุมสินเชื่อ BNPL ม.ค.70 ล็อกอายุ 20 ปี ขยับดอกเบี้ยไม่เกิน 20%  Thansettakij",
+    "source": "GN Thansettakij",
+    "published": "2026-11-29",
+    "sections": [
+      "regulation",
+      "cash_loan",
+      "bnpl"
+    ],
+    "summary_zh": "BoT 于 2077 年 1 月控制了 BNPL 贷款，锁定期限为 20 年，利率提高不超过 20%",
+    "is_major": true,
+    "fetched_date": "2026-11-30",
+    "title_zh": "【BNPL】 BoT 在 2077 年 1 月控制了 BNPL 贷款，锁定期限为 20 年，利率提高不超过 20% - Thansettakij",
+    "source_zh": "GN Thansettakij"
+  },
+  {
+    "title": "ธปท.รุกกำกับ Non-Bank ทั้งระบบ จ่อรื้ออัตราดอกเบี้ย-เพดานเงินกู้สูงเกินเหตุ - Thansettakij",
+    "url": "https://www.thansettakij.com/economy/674897",
+    "summary": "ธปท.รุกกำกับ Non-Bank ทั้งระบบ จ่อรื้ออัตราดอกเบี้ย-เพดานเงินกู้สูงเกินเหตุ  Thansettakij",
+    "source": "GN Thansettakij",
+    "published": "2026-11-30",
+    "sections": [
+      "regulation",
+      "cash_loan"
+    ],
+    "summary_zh": "BoT 采取行动监管整个系统的非银行机构，计划取消过高的利率和贷款上限",
+    "is_major": true,
+    "fetched_date": "2026-11-30",
+    "title_zh": "【现金贷】 BoT 采取行动监管整个系统的非银行机构，计划取消不合理的高利率和贷款上限 - Thansettakij",
+    "source_zh": "GN Thansettakij"
+  },
+  {
+    "title": "‘วิทัย’ ยกเครื่อง ‘แก้หนี้’ 11มาตรการ จัดระเบียบสินเชื่อ- คุมเข้มดอกเบี้ย - bangkokbiznews",
+    "url": "https://www.bangkokbiznews.com/finance/1262850",
+    "summary": "‘วิทัย’ ยกเครื่อง ‘แก้หนี้’ 11มาตรการ จัดระเบียบสินเชื่อ- คุมเข้มดอกเบี้ย  bangkokbiznews",
+    "source": "GN BOT Regulation",
+    "published": "2026-11-29",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "“Withai”全面改革“债务解决方案”，采取 11 项措施来组织信贷 - 严格控制利率 bangkokbiznews",
+    "is_major": true,
+    "fetched_date": "2026-11-30",
+    "title_zh": "【现金贷】 “Withai”全面改革“债务解决方案”，采取11项措施组织信贷——严格控制利息 - bangkokbiznews",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "QR payment in Thailand for expats: Residents vs tourists - Expatica",
+    "url": "https://www.expatica.com/th/finance/money/qr-payment-in-thailand-2175087/",
+    "summary": "QR payment in Thailand for expats: Residents vs tourists  Expatica",
+    "source": "Expatica",
+    "published": "2026-11-06",
+    "sections": [
+      "e_wallet"
+    ],
+    "summary_zh": "外籍人士在泰国的二维码支付：居民与游客 Expatica",
+    "is_major": false,
+    "fetched_date": "2026-11-30",
+    "title_zh": "【电子钱包】 外国人在泰国的二维码支付：居民与游客 - Expatica",
+    "source_zh": "Expatica"
+  },
+  {
     "title": "สภาพัฒน์ เผย คนไทยยังพึ่งสินเชื่อส่วนบุคคลสู้ค่าครองชีพ เตือนระวังแอปฯ เงินกู้เถื่อน - วารสารการเงินธนาคาร",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JRFY0Ujlfc09jenhPTkxWSkI4SkVMSzljcW43TEU4eDBJZHh5YWE2S1M4am5HVTlMNjVQZ2ViUWxiWmVHbXBta0VDMXNrZnBDQVVVRQ?oc=5",
     "summary": "สภาพัฒน์ เผย คนไทยยังพึ่งสินเชื่อส่วนบุคคลสู้ค่าครองชีพ เตือนระวังแอปฯ เงินกู้เถื่อน  วารสารการเงินธนาคาร",
