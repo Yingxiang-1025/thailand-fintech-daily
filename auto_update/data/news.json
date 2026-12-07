@@ -1,5 +1,81 @@
 [
   {
+    "title": "พิโกไฟแนนซ์: กู้เงินผ่านแอปฯ อย่างไรให้ปลอดภัย ความเสี่ยงมีอะไรบ้าง - BBC",
+    "url": "https://www.bbc.com/thai/articles/cklyljeevm56o",
+    "summary": "พิโกไฟแนนซ์: กู้เงินผ่านแอปฯ อย่างไรให้ปลอดภัย ความเสี่ยงมีอะไรบ้าง  BBC",
+    "source": "GN Legal Loan App",
+    "published": "2026-11-19",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "Pico Finance：通过应用程序借钱。如何才能安全？有哪些风险？英国广播公司",
+    "is_major": true,
+    "fetched_date": "2026-12-07",
+    "title_zh": "【现金贷】 Pico Finance：通过应用程序借钱。如何才能安全？有哪些风险？ - 英国广播公司",
+    "source_zh": "GN Legal Loan App"
+  },
+  {
+    "title": "พาณิชย์กางแผนผลไม้ปี 70 รับมือผลผลิต 7.5 แสนตัน อัดสินเชื่อ 3.3 พันล้าน - Thansettakij",
+    "url": "https://www.thansettakij.com/economy/675361",
+    "summary": "พาณิชย์กางแผนผลไม้ปี 70 รับมือผลผลิต 7.5 แสนตัน อัดสินเชื่อ 3.3 พันล้าน  Thansettakij",
+    "source": "GN Thansettakij",
+    "published": "2026-12-06",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "商务部公布2077年水果计划，产量75万吨，新增贷款33亿",
+    "is_major": true,
+    "fetched_date": "2026-12-07",
+    "title_zh": "【现金贷】 商务部公布2077年水果计划，产量75万吨，新增贷款33亿 - Thansettakij",
+    "source_zh": "GN Thansettakij"
+  },
+  {
+    "title": "รัฐกาง 6 มาตรการรับมือผลไม้ปี 70 ดันส่งออกโต 5% พ่วงสินเชื่อ ธ.ก.ส. 3.34 พันล้าน - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/news/887383",
+    "summary": "รัฐกาง 6 มาตรการรับมือผลไม้ปี 70 ดันส่งออกโต 5% พ่วงสินเชื่อ ธ.ก.ส. 3.34 พันล้าน  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-06",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "政府出台6项措施应对2077年水果，推动出口增长5%，同时提供33.4亿BAAC贷款。网上商业新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-07",
+    "title_zh": "【现金贷】 政府出台6项措施应对2077年水果 推动出口增长5% 北汽贷款33.4亿 - 财经头条",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "Bank of Thailand Backs 1:1 Baht Stablecoin While Tightening Cross-Border Payment Rules - Bitcoin News",
+    "url": "https://news.bitcoin.com/bank-of-thailand-backs-11-baht-stablecoin-while-tightening-cross-border-payment-rules/",
+    "summary": "Bank of Thailand Backs 1:1 Baht Stablecoin While Tightening Cross-Border Payment Rules  Bitcoin News",
+    "source": "Bitcoin News",
+    "published": "2026-06-30",
+    "sections": [
+      "regulation",
+      "e_wallet"
+    ],
+    "summary_zh": "泰国银行支持 1:1 泰铢稳定币，同时收紧跨境支付规则 比特币新闻",
+    "is_major": true,
+    "fetched_date": "2026-12-07",
+    "title_zh": "【金融科技】 泰国银行支持 1:1 泰铢稳定币，同时收紧跨境支付规则 - 比特币新闻",
+    "source_zh": "Bitcoin News"
+  },
+  {
+    "title": "Climatize ฟินเทคสหรัฐ เปิดโอกาสประชาชนร่วมลงทุนพลังงานหมุนเวียน ขั้นต่ำ $10 - bangkokbiznews",
+    "url": "https://www.bangkokbiznews.com/sustainability/1263772",
+    "summary": "Climatize ฟินเทคสหรัฐ เปิดโอกาสประชาชนร่วมลงทุนพลังงานหมุนเวียน ขั้นต่ำ $10  bangkokbiznews",
+    "source": "bangkokbiznews",
+    "published": "2026-12-06",
+    "sections": [
+      "digital_lending"
+    ],
+    "summary_zh": "美国金融科技公司 Climatize 为公民提供至少 10 美元投资可再生能源的机会 bangkokbiznews",
+    "is_major": false,
+    "fetched_date": "2026-12-07",
+    "title_zh": "【金融科技】 美国金融科技公司Climatize为人们提供至少10美元投资可再生能源的机会 - bangkokbiznews",
+    "source_zh": "bangkokbiznews"
+  },
+  {
     "title": "KTC กางแผนปี 2570 ดันยอดรูดบัตรโต 8-10% ใช้ AI ช่วยพิจารณาสินเชื่อ คุมหนี้เสียไม่เกิน 2% - thestandard.co",
     "url": "https://thestandard.co/ktc-targets-spending-growth-ai-loan/",
     "summary": "KTC กางแผนปี 2570 ดันยอดรูดบัตรโต 8-10% ใช้ AI ช่วยพิจารณาสินเชื่อ คุมหนี้เสียไม่เกิน 2%  thestandard.co",
