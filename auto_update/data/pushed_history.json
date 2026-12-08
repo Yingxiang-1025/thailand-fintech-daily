@@ -1,14 +1,4 @@
 {
-  "2026-11-07": [
-    "https://www.prachachat.net/finance/news-2092488",
-    "https://www.thansettakij.com/finance/stockmarket/673100",
-    "https://www.thansettakij.com/finance/stockmarket/673125",
-    "https://www.kaohoon.com/news/878757",
-    "https://www.kaohoon.com/news/878634",
-    "https://www.kaohoon.com/news/878562",
-    "https://www.kaohoon.com/news/878764",
-    "https://www.kaohoon.com/news/878401"
-  ],
   "2026-11-08": [
     "https://www.kaohoon.com/news/878583",
     "https://thestandard.co/bot-money-changer-license-pause-2027/",
@@ -298,5 +288,8 @@
     "https://www.thansettakij.com/economy/675361",
     "https://www.kaohoon.com/news/887383",
     "https://www.bangkokbiznews.com/sustainability/1263772"
+  ],
+  "2026-12-08": [
+    "https://fintechnews.sg/143330/thailand/clicx-thailand-virtual-bank-aws/"
   ]
 }
