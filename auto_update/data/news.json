@@ -1,5 +1,82 @@
 [
   {
+    "title": "ทีทีบี โชว์สินเชื่อคนผ่อนดีอนุมัติ 1.03 หมื่นล้าน รุก EV-ขยายฐาน Wealth Banking - ประชาชาติธุรกิจ",
+    "url": "https://www.prachachat.net/finance/news-2109984",
+    "summary": "ทีทีบี โชว์สินเชื่อคนผ่อนดีอนุมัติ 1.03 หมื่นล้าน รุก EV-ขยายฐาน Wealth Banking  ประชาชาติธุรกิจ",
+    "source": "GN Prachachat Finance",
+    "published": "2026-12-11",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "Prachachat Turakij 表示，TTB 显示批准了 103 亿笔分期贷款，推动电动汽车扩大财富银行基础。",
+    "is_major": true,
+    "fetched_date": "2026-12-12",
+    "title_zh": "【现金贷】 TTB显示已批准103亿分期贷款，推动电动汽车扩大财富银行基础 - Prachachat Turakij",
+    "source_zh": "GN Prachachat Finance"
+  },
+  {
+    "title": "Thailand Fintech & Digital Payments Market Report 2026 - PromptPay, TrueMoney, KBank, BOT Sandbox, SCB | USD 77-80 Billion Outlook by 2030 as Cross-Border and B2B Payments Surge - Yahoo Finance UK",
+    "url": "https://uk.finance.yahoo.com/news/thailand-fintech-digital-payments-market-165200615.html",
+    "summary": "Thailand Fintech & Digital Payments Market Report 2026 - PromptPay, TrueMoney, KBank, BOT Sandbox, SCB | USD 77-80 Billion Outlook by 2030 as Cross-Border and B2B Payments Surge  Yahoo Finance UK",
+    "source": "GN TrueMoney",
+    "published": "2026-12-11",
+    "sections": [
+      "regulation",
+      "e_wallet",
+      "digital_bank"
+    ],
+    "summary_zh": "2026 年泰国金融科技和数字支付市场报告 - PromptPay、TrueMoney、KBank、BOT Sandbox、SCB |跨境和 B2B 支付激增，预计到 2030 年将达到 77-800 亿美元 雅虎财经",
+    "is_major": true,
+    "fetched_date": "2026-12-12",
+    "title_zh": "【监管】 2026 年泰国金融科技和数字支付市场报告 - PromptPay、TrueMoney、KBank、BOT Sandbox、SCB |跨境和 B2B 支付激增，预计到 2030 年将达到 77-800 亿美元 - 雅虎财经",
+    "source_zh": "GN TrueMoney"
+  },
+  {
+    "title": "ทีทีบีโชว์ผลงานปี 69 สินเชื่อคนผ่อนดีทะลุ 1.03 หมื่นล้าน EV โต 133% - thansettakij",
+    "url": "https://www.thansettakij.com/finance/675683",
+    "summary": "ทีทีบีโชว์ผลงานปี 69 สินเชื่อคนผ่อนดีทะลุ 1.03 หมื่นล้าน EV โต 133%  thansettakij",
+    "source": "GN Thansettakij",
+    "published": "2026-12-11",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "TTB 公布 2026 年业绩，良好分期贷款超过 103 亿电动汽车，增长 133%",
+    "is_major": true,
+    "fetched_date": "2026-12-12",
+    "title_zh": "【现金贷】 TTB 公布 2026 年业绩，良好分期贷款超过 103 亿辆电动汽车，增长 133% - Thansettakij",
+    "source_zh": "GN Thansettakij"
+  },
+  {
+    "title": "TTB เดินหน้าปั้นการเติบโตยั่งยืน โชว์สินเชื่อคนผ่อนดี 1.03 หมื่นล้าน-ลูกค้า Wealth โต 5% - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/news/888439",
+    "summary": "TTB เดินหน้าปั้นการเติบโตยั่งยืน โชว์สินเชื่อคนผ่อนดี 1.03 หมื่นล้าน-ลูกค้า Wealth โต 5%  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-11",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "TTB 向前迈进，创造可持续增长 良好分期贷款显示 103 亿泰铢 - 财富客户增长 5% 在线商业股票新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-12",
+    "title_zh": "【现金贷】 TTB 向前迈进，创造可持续增长 良好分期贷款显示 103 亿泰铢 - 财富客户增长 5% - 在线商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "สินเชื่อรถยนต์ EV - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/tag/%E0%B8%AA%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A3%E0%B8%96%E0%B8%A2%E0%B8%99%E0%B8%95%E0%B9%8C-ev",
+    "summary": "สินเชื่อรถยนต์ EV  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-11",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "汽车贷款 EV 在线商业股票新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-12",
+    "title_zh": "【现金贷】 电动汽车贷款 - 在线商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
     "title": "72 ชม. โหด ยอดขอสินเชื่อทะลุร้อยเท่า ‘CLICX’ แบงก์แรกบน ‘คลาวด์’ - ประชาชาติธุรกิจ",
     "url": "https://www.prachachat.net/tech/news-2108327",
     "summary": "72 ชม. โหด ยอดขอสินเชื่อทะลุร้อยเท่า ‘CLICX’ แบงก์แรกบน ‘คลาวด์’  ประชาชาติธุรกิจ",
