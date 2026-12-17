@@ -1,5 +1,110 @@
 [
   {
+    "title": "สินเชื่อแฟรนไชส์ - ข่าวหุ้นธุรกิจออนไลน์ - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/tag/%E0%B8%AA%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%81%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B9%84%E0%B8%8A%E0%B8%AA%E0%B9%8C",
+    "summary": "สินเชื่อแฟรนไชส์ - ข่าวหุ้นธุรกิจออนไลน์  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-15",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "特许经营贷款 - 在线商业新闻 在线商业新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【现金贷】 特许经营贷款 - 在线商业新闻 - 在线商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "Roblox Taps Coda to Give Southeast Asian Users More Ways to Pay",
+    "url": "https://fintechnews.sg/144091/payments/coda-roblox-southeast-asia-payments/",
+    "summary": "Roblox has tapped Coda to offer more ways for users to purchase its virtual currency across Southeast Asia. The partnership brings Robux to Codashop’s official website in Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore and Thailand. Users can pay through e-wallets, bank transfers, mobile carrier billing and over-the-counter options without making purchases within the [...]\nThe post Roblox Taps Coda to Give Southeast Asian Users More Ways to Pay appeared first on Fintech ",
+    "source": "Fintech News SG",
+    "published": "2026-12-16",
+    "sections": [
+      "e_wallet"
+    ],
+    "summary_zh": "Roblox 已利用 Coda 为用户提供更多在东南亚购买其虚拟货币的方式。此次合作使 Robux 登陆 Codashop 在柬埔寨、印度尼西亚、老挝、马来西亚、缅甸、菲律宾、新加坡和泰国的官方网站。用户可以通过电子钱包、银行转账、移动运营商计费和场外交易选项进行支付，而无需在 [...]\nRoblox 利用 Coda 为东南亚用户提供更多支付方式的帖子首先出现在 Fintech 上",
+    "is_major": false,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【金融科技】 Roblox 利用 Coda 为东南亚用户提供更多支付方式",
+    "source_zh": "Fintech News SG"
+  },
+  {
+    "title": "Bank of Thailand sets baht stablecoin rules for 2027, pauses money changer licences - Thaiger",
+    "url": "https://thethaiger.com/news/business/bank-of-thailand-sets-baht-stablecoin-rules-for-2027-pauses-money-changer-licences",
+    "summary": "Bank of Thailand sets baht stablecoin rules for 2027, pauses money changer licences  Thaiger",
+    "source": "Thaiger",
+    "published": "2026-11-08",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "泰国央行制定 2027 年泰铢稳定币规则，暂停货币兑换商牌照 Thaiger",
+    "is_major": true,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【金融科技】 泰国央行制定 2027 年泰铢稳定币规则，暂停货币兑换商许可证 - Thaiger",
+    "source_zh": "Thaiger"
+  },
+  {
+    "title": "Thai fintech APFS secures funding through NextFin Asia to expand access to insurance - PR Newswire Asia",
+    "url": "https://en.prnasia.com/releases/apac/thai-fintech-apfs-secures-funding-through-nextfin-asia-to-expand-access-to-insurance-560932.shtml",
+    "summary": "Thai fintech APFS secures funding through NextFin Asia to expand access to insurance  PR Newswire Asia",
+    "source": "PR Newswire Asia",
+    "published": "2026-12-17",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "泰国金融科技 APFS 通过 NextFin Asia 获得资金，以扩大保险范围 美通社亚洲",
+    "is_major": false,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【融资】 泰国金融科技 APFS 通过 NextFin Asia 获得资金以扩大保险范围 - 美通社亚洲",
+    "source_zh": "PR Newswire Asia"
+  },
+  {
+    "title": "Thai fintech firm Salary Hero raises $7.6m series A - Tech in Asia",
+    "url": "https://www.techinasia.com/news/thai-fintech-firm-salary-hero-raises-76m-series",
+    "summary": "Thai fintech firm Salary Hero raises $7.6m series A  Tech in Asia",
+    "source": "Tech in Asia",
+    "published": "2026-10-14",
+    "sections": [
+      "digital_lending"
+    ],
+    "summary_zh": "泰国金融科技公司 Salary Hero 在亚洲 A 轮技术融资中筹集了 760 万美元",
+    "is_major": false,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【融资】 泰国金融科技公司 Salary Hero 获 760 万美元 A 轮融资",
+    "source_zh": "Tech in Asia"
+  },
+  {
+    "title": "Economic Pulse Issue 12: What Drives Investment among Thai Domestic and Exporting Firms? Evidence from Thai Firm-Level Financial Statements - Bank of Thailand",
+    "url": "https://www.bot.or.th/th/research-and-publications/research/economic-pulse/economic-pulse-202609v2.html",
+    "summary": "Economic Pulse Issue 12: What Drives Investment among Thai Domestic and Exporting Firms? Evidence from Thai Firm-Level Financial Statements  Bank of Thailand",
+    "source": "Bank of Thailand",
+    "published": "2026-09-08",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "经济脉搏第 12 期：泰国国内和出口企业的投资动力是什么？来自泰国公司级财务报表的证据 泰国银行",
+    "is_major": true,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【监管】 经济脉搏第 12 期：泰国国内和出口企业的投资动力是什么？来自泰国公司级财务报表的证据 - 泰国银行",
+    "source_zh": "Bank of Thailand"
+  },
+  {
+    "title": "ธปท.จ่อเพิ่มไลเซนส์ ‘แบงก์’ เปิดทาง ‘ต่างชาติ’ -ปลุกแข่งขันระบบการเงินไทย\n.\nเมื่อภูมิทัศน์ “ธุรกิจธนาคาร” (แบงก์) กำลังเผชิญความเปลี่ยนแปลงจากโลกการเงินที่ไร้พรมแดน เทคโนโลยีดิจิทัล และรูปแบบความต้องการบริการทางการเงินที่ซับซ้อนขึ้น ทำให้โครงสร้างผู้เล่นในระบบธนาคารแบบเดิมอาจไม่เพียงพอต่อการแข่งขันในอนาคต\n.\nนางสาววิภาวิน พรหมบุญ ผู้ช่วยผู้ว่าการ สายนโยบายสถาบันการเงิน ธนาคารแห่งประเทศไทย (ธปท.) เปิดเผยว่า สิ่งที่ธปท.อยู่ระหว่างการดำเนินการคือ การปรับปรุงเกณฑ์สำหรับธนาคารต่างชาติรายเดิมให้สามารถดำเนินธุรกิจได้คล่องตัว ลดข้อจำกัดในการทำธุรกิจเพื่อตอบโจทย์ผู้ใช้บริการทางการเงินให้มากขึ้น\n.\nและอยู่ระหว่างการศึกษาและพิจารณาเพื่อเปิดโอกาสให้ผู้เล่นรายใหม่เข้ามามากขึ้น จากแบงก์เดิมที่ให้บริการในปัจจุบัน และการทบทวนขอบเขตธุรกิจของธนาคารไทยให้สามารถให้บริการได้กว้างมากขึ้น\n.\n📌ทบทวน Landscape แบงก์\n.\nการทบทวนภูมิทัศน์ของระบบสถาบันการเงิน (Landscape) เป็นสิ่งที่ต้องดำเนินการอย่างต่อเนื่อง โดยต้องพิจารณาผู้เล่นแต่ละกลุ่มว่ามีบทบาทและทำหน้าที่ได้ดีเพียงใด บริการที่นำเสนอสามารถตอบโจทย์ผู้ใช้บริการหร - Facebook",
+    "url": "https://www.facebook.com/bangkokbiznews/posts/%E0%B8%98%E0%B8%9B%E0%B8%97%E0%B8%88%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%84%E0%B8%A5%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B9%81%E0%B8%9A%E0%B8%87%E0%B8%81%E0%B9%8C-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%97%E0%B8%B2%E0%B8%87-%E0%B8%95%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4-%E0%B8%9B%E0%B8%A5%E0%B8%B8%E0%B8%81%E0%B9%81%E0%B8%82%E0%B9%88%E0%B8%87%E0%B8%82%E0%B8%B1%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%97%E0%B8%B1%E0%B8%A8%E0%B8%99/1685109696987943/",
+    "summary": "ธปท.จ่อเพิ่มไลเซนส์ ‘แบงก์’ เปิดทาง ‘ต่างชาติ’ -ปลุกแข่งขันระบบการเงินไทย\n.\nเมื่อภูมิทัศน์ “ธุรกิจธนาคาร” (แบงก์) กำลังเผชิญความเปลี่ยนแปลงจากโลกการเงินที่ไร้พรมแดน เทคโนโลยีดิจิทัล และรูปแบบความต้องการบริการทางการเงินที่ซับซ้อนขึ้น ทำให้โครงสร้างผู้เล่นในระบบธนาคารแบบเดิมอาจไม่เพียงพอต่อการแข่งขันในอนาคต\n.\nนางสาววิภาวิน พรหมบุญ ผู้ช่วยผู้ว่าการ สายนโยบายสถาบันการเงิน ธนาคารแห่งประเทศไทย (ธปท.) เปิดเผยว่า สิ่งที่ธปท.อยู่ระหว่างการดำเนินการคือ การปรับปรุงเกณฑ์สำหรับธนาคารต่างชาติรายเดิมให้สามารถด",
+    "source": "Facebook",
+    "published": "2026-12-16",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "BoT计划增加“银行”牌照，为“外国人”开辟道路——唤醒泰国金融体系的竞争\n。\n当“银行业务”（银行）面临无国界金融世界的变化时。数字技术和更复杂的金融服务需求模式导致传统银行体系的参与者结构可能不足以在未来进行竞争。\n。\n泰国银行（BoT）金融机构政策小组助理行长 Wipawin Phhromboon 女士透露，BoT 目前正在开展的工作是： 提高现有外资银行的标准，使其能够",
+    "is_major": true,
+    "fetched_date": "2026-12-17",
+    "title_zh": "【现金贷】 BoT计划增加“银行”牌照，为“外国人”开辟道路——唤醒泰国金融体系的竞争\n。\n当“银行业务”（银行）面临无国界金融世界的变化时。数字技术和更复杂的金融服务需求模式导致传统银行体系的参与者结构可能不足以在未来进行竞争。\n。\n泰国银行（BoT）金融机构政策小组助理行长Wipawin Phromboon女士透露，BoT目前正在开展的工作是：提高现有外资银行的标准，以实现灵活的业务运营。减少经营限制，满足更多金融服务用户的需求。\n。\n并正在研究考虑让更多新玩家进入。来自目前提供服务的同一家银行，并审查泰国银行的业务范围，以便能够提供更广泛的服务。\n。\n📌回顾景观银行\n。\n审视金融机构体系的景观（Landscape）是必须持续进行的事情。必须考虑每组参与者的角色以及他们履行职责的情况。所提供的服务能否满足服务使用者的需求？ - Facebook",
+    "source_zh": "Facebook"
+  },
+  {
     "title": "‘ยูโอบี’ ดึงดาต้า POS-สินเชื่อแฟรนไชส์หนุนเอสเอ็มอีไทยเข้าถึงแหล่งทุนคว้า 4 รางวัล SME Banking - ประชาชาติธุรกิจ",
     "url": "https://www.prachachat.net/finance/news-2111707",
     "summary": "‘ยูโอบี’ ดึงดาต้า POS-สินเชื่อแฟรนไชส์หนุนเอสเอ็มอีไทยเข้าถึงแหล่งทุนคว้า 4 รางวัล SME Banking  ประชาชาติธุรกิจ",
