@@ -1,5 +1,145 @@
 [
   {
+    "title": "แบงก์ชาติ ทดลองเปิดบริการ SME Credit Portal แฟลตฟอร์มจับคู่สินเชื่อเพื่อเอสเอ็มอี - ประชาชาติธุรกิจ",
+    "url": "https://www.prachachat.net/finance/news-2116651",
+    "summary": "แบงก์ชาติ ทดลองเปิดบริการ SME Credit Portal แฟลตฟอร์มจับคู่สินเชื่อเพื่อเอสเอ็มอี  ประชาชาติธุรกิจ",
+    "source": "GN Prachachat Finance",
+    "published": "2026-12-28",
+    "sections": [
+      "cash_loan"
+    ],
+    "summary_zh": "泰国银行正在试开放中小企业信贷门户服务，这是一个面向中小企业的贷款匹配平台Pracachat Turakij。",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【信贷】 泰国央行正在测试开放中小企业信贷门户服务，这是面向中小企业的贷款匹配平台 - Prachachat Turakij",
+    "source_zh": "GN Prachachat Finance"
+  },
+  {
+    "title": "The Advantages and Limitations of Using TrueMoney Wallet for Online Transactions - PC Tech Magazine",
+    "url": "https://pctechmag.com/2026/12/the-advantages-and-limitations-of-using-truemoney-wallet-for-online-transactions/",
+    "summary": "The Advantages and Limitations of Using TrueMoney Wallet for Online Transactions  PC Tech Magazine",
+    "source": "GN TrueMoney",
+    "published": "2026-12-28",
+    "sections": [
+      "e_wallet"
+    ],
+    "summary_zh": "使用 TrueMoney 钱包进行在线交易的优点和局限性 PC Tech Magazine",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【电子钱包】 使用 TrueMoney 钱包进行在线交易的优点和局限性 - PC Tech Magazine",
+    "source_zh": "GN TrueMoney"
+  },
+  {
+    "title": "ธปท. คุมสินเชื่อ BNPL สกัดหนี้เกินตัว ล็อกดอกเบี้ยรวมไม่เกิน 20% - thansettakij",
+    "url": "https://www.thansettakij.com/finance/676755",
+    "summary": "ธปท. คุมสินเชื่อ BNPL สกัดหนี้เกินตัว ล็อกดอกเบี้ยรวมไม่เกิน 20%  thansettakij",
+    "source": "GN Thansettakij",
+    "published": "2026-12-28",
+    "sections": [
+      "regulation",
+      "cash_loan",
+      "bnpl"
+    ],
+    "summary_zh": "BoT 控制 BNPL 贷款以防止过度负债。锁定总利息不超过 20%thansettakij",
+    "is_major": true,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【BNPL】 BoT 控制 BNPL 贷款以防止过度负债。锁定总利息不超过20%——thansettakij",
+    "source_zh": "GN Thansettakij"
+  },
+  {
+    "title": "“ธปท.” คลอดเกณฑ์คุม BNPL ดีเดย์ 1 ม.ค. 70 ล็อกวงเงิน 5 หมื่น กดเพดานดอกเบี้ย 20% - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/news/local/892459",
+    "summary": "“ธปท.” คลอดเกณฑ์คุม BNPL ดีเดย์ 1 ม.ค. 70 ล็อกวงเงิน 5 หมื่น กดเพดานดอกเบี้ย 20%  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-28",
+    "sections": [
+      "regulation",
+      "bnpl"
+    ],
+    "summary_zh": "“BoT”宣布控制 BNPL 的标准，70 年 1 月 1 日 D-Day，将信贷限额锁定在 50,000，并压低利息上限。20%  在线商业股票新闻",
+    "is_major": true,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【BNPL】 “BoT”于 77 年 1 月 1 日 D-Day 宣布监管 BNPL 的标准，将信贷限额锁定在 50,000，将利息上限推至 20% - 在线商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "แบงก์ชาติ เคาะเกณฑ์คุม BNPL ต้องขอใบอนุญาต ขอสินเชื่อต้องอายุ 20 ปี จำกัดเพดานค่าธรรม+บริการไม่เกิน 20% ต่อปี - thestandard.co",
+    "url": "https://thestandard.co/bot-regulates-bnpl-credit-rules/",
+    "summary": "แบงก์ชาติ เคาะเกณฑ์คุม BNPL ต้องขอใบอนุญาต ขอสินเชื่อต้องอายุ 20 ปี จำกัดเพดานค่าธรรม+บริการไม่เกิน 20% ต่อปี  thestandard.co",
+    "source": "GN TheStandard Wealth",
+    "published": "2026-12-28",
+    "sections": [
+      "cash_loan",
+      "bnpl"
+    ],
+    "summary_zh": "泰国央行提高监管BNPL的标准，要求其申请牌照时申请贷款必须年满20岁。每年上限费用+服务不超过20%。  标准网",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【BNPL】 泰国央行提高BNPL监管标准，要求其申请牌照 申请贷款必须年满20岁。每年上限费用+服务不超过20% - thestandard.co",
+    "source_zh": "GN TheStandard Wealth"
+  },
+  {
+    "title": "ธปท.คุม “ซื้อก่อน จ่ายทีหลัง” อายุขั้นต่ำ 20 ปี วงเงิน 2-5 หมื่นบาท - Policy Watch",
+    "url": "https://policywatch.thaipbs.or.th/article/finance-192",
+    "summary": "ธปท.คุม “ซื้อก่อน จ่ายทีหลัง” อายุขั้นต่ำ 20 ปี วงเงิน 2-5 หมื่นบาท  Policy Watch",
+    "source": "GN BOT Regulation",
+    "published": "2026-12-28",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "BoT 规定“先买后付”，最低年龄 20 岁，信用额度 20-50,000 泰铢，政策观察",
+    "is_major": true,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【现金贷】 BoT 规定“先买后付”，最低年龄 20 岁，信用额度 20-50,000 泰铢 - 政策观察",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "ธปท.คุม BNPL กำหนดเพดานดอกเบี้ย-วงเงิน สกัดหนี้ ‘ซื้อก่อนจ่ายทีหลัง’ - spacebar.th",
+    "url": "https://spacebar.th/business/bot-regulate-buy-now-pay-later-curbing-debt",
+    "summary": "ธปท.คุม BNPL กำหนดเพดานดอกเบี้ย-วงเงิน สกัดหนี้ ‘ซื้อก่อนจ่ายทีหลัง’  spacebar.th",
+    "source": "GN BOT Regulation",
+    "published": "2026-12-28",
+    "sections": [
+      "regulation",
+      "bnpl"
+    ],
+    "summary_zh": "BoT 控制 BNPL，设定利息上限和信贷额度以遏制债务“现在购买，稍后付款” spacebar.th",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【BNPL】 BoT 控制 BNPL，设定利息上限和信贷限额以遏制债务“现在购买，稍后付款” - spacebar.th",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "ธปท. เปิด 5 เกณฑ์คุม “ซื้อก่อน จ่ายทีหลัง” อายุขั้นต่ำ 20 ปี เริ่มใช้ 1 ม.ค.70 - Facebook",
+    "url": "https://www.facebook.com/thunhoonnews/posts/%E0%B8%98%E0%B8%9B%E0%B8%97-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94-5-%E0%B9%80%E0%B8%81%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%84%E0%B8%B8%E0%B8%A1-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B8%88%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%AD%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%82%E0%B8%B1%E0%B9%89%E0%B8%99%E0%B8%95%E0%B9%88%E0%B9%8D%E0%B8%B2-20-%E0%B8%9B%E0%B8%B5-%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B9%83%E0%B8%8A%E0%B9%89-1-%E0%B8%A1%E0%B8%8470/122227147850766798/",
+    "summary": "ธปท. เปิด 5 เกณฑ์คุม “ซื้อก่อน จ่ายทีหลัง” อายุขั้นต่ำ 20 ปี เริ่มใช้ 1 ม.ค.70  Facebook",
+    "source": "GN BOT Regulation",
+    "published": "2026-12-28",
+    "sections": [
+      "digital_lending"
+    ],
+    "summary_zh": "BoT 开放 5 个标准来控制“先买后付款”，最低年龄为 20 岁，70 年 1 月 1 日生效",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【金融科技】 BoT 开放 5 个标准控制“先买后付”，最低年龄 20 岁，2077 年 1 月 1 日生效 - Facebook",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "Bank Of Thailand’s Cash, Gold, And Digital Asset Controls Combating The Grey Economy - Legal 500",
+    "url": "https://www.legal500.com/intelligence/thailand/finance-and-banking/bank-of-thailands-cash-gold-and-digital-asset-controls-combating-the-grey-economy",
+    "summary": "Bank Of Thailand’s Cash, Gold, And Digital Asset Controls Combating The Grey Economy  Legal 500",
+    "source": "Legal 500",
+    "published": "2026-09-16",
+    "sections": [
+      "regulation"
+    ],
+    "summary_zh": "泰国银行打击灰色经济的现金、黄金和数字资产控制 Legal 500",
+    "is_major": false,
+    "fetched_date": "2026-12-29",
+    "title_zh": "【金融科技】 泰国央行打击灰色经济的现金、黄金和数字资产控制 - Legal 500",
+    "source_zh": "Legal 500"
+  },
+  {
     "title": "ทางรอด SME ไทย จี้ ปรับเกณฑ์สินเชื่อ ใช้ข้อมูลธุรกิจจริง เปิดทางเข้าถึงทุน - thansettakij",
     "url": "https://www.thansettakij.com/finance/676705",
     "summary": "ทางรอด SME ไทย จี้ ปรับเกณฑ์สินเชื่อ ใช้ข้อมูลธุรกิจจริง เปิดทางเข้าถึงทุน  thansettakij",
