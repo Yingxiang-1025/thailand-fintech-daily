@@ -1,5 +1,100 @@
 [
   {
+    "title": "PI อัพเป้า KBANK ใหม่ 285 บาท รับสินเชื่อโตแกร่ง ดันกำไรปี 70 โต 6.2% - ข่าวหุ้นธุรกิจออนไลน์",
+    "url": "https://www.kaohoon.com/news/892725",
+    "summary": "PI อัพเป้า KBANK ใหม่ 285 บาท รับสินเชื่อโตแกร่ง ดันกำไรปี 70 โต 6.2%  ข่าวหุ้นธุรกิจออนไลน์",
+    "source": "GN Kaohoon",
+    "published": "2026-12-29",
+    "sections": [
+      "cash_loan",
+      "digital_bank"
+    ],
+    "summary_zh": "PI上调KBANK目标至285泰铢，贷款增长强劲，推动2077年利润增长6.2%，在线商业新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【现金贷】 PI将KBANK目标提高至285泰铢，贷款增长强劲，推动2077年利润增长6.2% - 商业新闻",
+    "source_zh": "GN Kaohoon"
+  },
+  {
+    "title": "ธปท. ออกหลักเกณฑ์กำกับดูแลธุรกิจสินเชื่อซื้อก่อน จ่ายทีหลัง (BNPL) ยกระดับการคุ้มครองผู้บริโภค พร้อมมาตรการดูแลผู้ใช้บริการเดิม - Bank of Thailand",
+    "url": "https://www.bot.or.th/th/news-and-media/news/news-20261228.html",
+    "summary": "ธปท. ออกหลักเกณฑ์กำกับดูแลธุรกิจสินเชื่อซื้อก่อน จ่ายทีหลัง (BNPL) ยกระดับการคุ้มครองผู้บริโภค พร้อมมาตรการดูแลผู้ใช้บริการเดิม  Bank of Thailand",
+    "source": "GN BOT Regulation",
+    "published": "2026-12-28",
+    "sections": [
+      "regulation",
+      "cash_loan",
+      "bnpl"
+    ],
+    "summary_zh": "BoT 发布法规规范“先买后付”(BNPL) 业务，以加强消费者保护。采取措施照顾泰国银行现有服务用户",
+    "is_major": true,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【监管】 BoT 发布法规规范“先买后付”(BNPL) 业务，以加强消费者保护。采取措施照顾现有服务用户 - 泰国银行",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "ธปท. ออก 5 เกณฑ์คุม Buy Now Pay Later (BNPL) รับปี 2570 - Marketing Oops!",
+    "url": "https://www.marketingoops.com/reports/industry-insight/buy-now-pay-later-bot-regulations-2027/",
+    "summary": "ธปท. ออก 5 เกณฑ์คุม Buy Now Pay Later (BNPL) รับปี 2570  Marketing Oops!",
+    "source": "GN BOT Regulation",
+    "published": "2026-12-29",
+    "sections": [
+      "regulation",
+      "bnpl"
+    ],
+    "summary_zh": "BoT 发布 5 项标准来控制 2027 年的“先买后付”(BNPL)。营销糟糕！",
+    "is_major": true,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【BNPL】 BoT 发布 2027 年控制“先买后付”(BNPL) 的 5 项标准 - 营销糟糕！",
+    "source_zh": "GN BOT Regulation"
+  },
+  {
+    "title": "ธปท. ชี้ส่งออก AI-ท่องเที่ยว พยุงเศรษฐกิจปลายปี 69 เตือนปี 70 รับมือปัจจัยเสี่ยง การค้าสหรัฐฯ-เอลนีโญและว่างงานพุ่ง",
+    "url": "https://thestandard.co/bot-economic-outlook-exports-tourism-risks/",
+    "summary": "\nโฆษก ธปท. เผยส่งออก AI – ท่องเที่ยวยังช่วยพยุงเศร […]\nThe post ธปท. ชี้ส่งออก AI-ท่องเที่ยว พยุงเศรษฐกิจปลายปี 69 เตือนปี 70 รับมือปัจจัยเสี่ยง การค้าสหรัฐฯ-เอลนีโญและว่างงานพุ่ง appeared first on THE STANDARD.",
+    "source": "The Standard",
+    "published": "2026-12-29",
+    "sections": [
+      "digital_lending"
+    ],
+    "summary_zh": "BoT 发言人透露人工智能出口 - 旅游业也有助于支持经济 [...]\n央行指出人工智能旅游出口支撑2026年底经济，警告2020年应对美国贸易厄尔尼诺和失业率激增等风险因素首次出现在《标准》上。",
+    "is_major": true,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【金融科技】 BoT指出AI旅游出口支撑2026年底经济，警告2020年应对美国贸易厄尔尼诺和失业率飙升等风险因素",
+    "source_zh": "The Standard"
+  },
+  {
+    "title": "Bank of Thailand introduces new rules for Buy Now Pay Later loans from January 2027 - Pattaya Mail",
+    "url": "https://www.pattayamail.com/latestnews/news/bank-of-thailand-introduces-new-rules-for-buy-now-pay-later-loans-from-january-2027-576315",
+    "summary": "Bank of Thailand introduces new rules for Buy Now Pay Later loans from January 2027  Pattaya Mail",
+    "source": "Pattaya Mail",
+    "published": "2026-12-29",
+    "sections": [
+      "regulation",
+      "bnpl"
+    ],
+    "summary_zh": "泰国银行自 2027 年 1 月起推出“先买后付”贷款新规则 Pattaya Mail",
+    "is_major": false,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【BNPL】 泰国央行自 2027 年 1 月起推出“先买后付”贷款新规则 - Pattaya Mail",
+    "source_zh": "Pattaya Mail"
+  },
+  {
+    "title": "Thailand’s BNPL Final Rulebook: The 20% Rate Cap and 50,000-Baht Ceiling Taking Effect May 1, 2027 - Thailand Business News",
+    "url": "https://www.thailand-business-news.com/banking/348162-thailands-bnpl-final-rulebook-the-20-rate-cap-and-50000-baht-ceiling-taking-effect-may-1-2027",
+    "summary": "Thailand’s BNPL Final Rulebook: The 20% Rate Cap and 50,000-Baht Ceiling Taking Effect May 1, 2027  Thailand Business News",
+    "source": "Thailand Business News",
+    "published": "2026-12-29",
+    "sections": [
+      "bnpl"
+    ],
+    "summary_zh": "泰国 BNPL 最终规则手册：20% 的利率上限和 50,000 泰铢上限将于 2027 年 5 月 1 日生效  泰国商业新闻",
+    "is_major": false,
+    "fetched_date": "2026-12-30",
+    "title_zh": "【BNPL】 泰国 BNPL 最终规则手册：20% 的利率上限和 50,000 泰铢上限将于 2027 年 5 月 1 日生效 - 泰国商业新闻",
+    "source_zh": "Thailand Business News"
+  },
+  {
     "title": "แบงก์ชาติ ทดลองเปิดบริการ SME Credit Portal แฟลตฟอร์มจับคู่สินเชื่อเพื่อเอสเอ็มอี - ประชาชาติธุรกิจ",
     "url": "https://www.prachachat.net/finance/news-2116651",
     "summary": "แบงก์ชาติ ทดลองเปิดบริการ SME Credit Portal แฟลตฟอร์มจับคู่สินเชื่อเพื่อเอสเอ็มอี  ประชาชาติธุรกิจ",
